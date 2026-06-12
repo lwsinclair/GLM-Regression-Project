@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T18:39:55.528400Z",
+  "_captured_run_id": "r_019ebd216bea7e13a2efc7794b35b3b9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table locMerged created.",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

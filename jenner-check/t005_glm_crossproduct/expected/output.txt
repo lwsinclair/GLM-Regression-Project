@@ -1,0 +1,22 @@
+                              The GLM Procedure                              
+                        Dependent Variable: gradrate                         
+
+Source                    DF  Sum of Squares  Mean Square   F Value    Pr > F
+------------------  --------  --------------  -----------  --------  --------
+cbsatype                   1         0.00586      0.00586      0.85    0.3727
+tuition1k                  1         0.07944      0.07944     11.50    0.0044
+cbsatype:tuition1k         1         0.00012      0.00012      0.02    0.8983
+Error                     14         0.09670      0.00691                    
+
+Root MSE           0.08311    R-Square            0.8155
+Adj R-Sq            0.7760
+
+                       Parameter Estimates                       
+
+Parameter            Estimate  Standard Error   t Value  Pr > |t|
+-------------------  --------  --------------  --------  --------
+(Intercept)           0.53121         0.03522     15.08    <.0001
+cbsatype2            -0.04879         0.05299     -0.92    0.3727
+tuition1k             0.01042         0.00307      3.39    0.0044
+cbsatype2:tuition1k   0.00054         0.00415      0.13    0.8983
+

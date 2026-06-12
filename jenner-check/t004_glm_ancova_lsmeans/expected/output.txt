@@ -1,0 +1,40 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+LOC       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+City             10     50.00           10        50.00
+Rural             2     10.00           12        60.00
+Suburb            5     25.00           17        85.00
+Town              3     15.00           20       100.00
+                         The GLM Procedure                          
+                    Dependent Variable: gradrate                    
+
+Source           DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------  --------  --------------  -----------  --------  --------
+loc               3         0.06106      0.02035      3.14    0.0567
+tuition1k         1         0.13168      0.13168     20.30    0.0004
+Error            15         0.09729      0.00649                    
+
+Root MSE           0.08054    R-Square            0.8230
+Adj R-Sq            0.7758
+
+                   Parameter Estimates                   
+
+Parameter    Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------------  --------  --------
+(Intercept)   0.49892         0.03556     14.03    <.0001
+locRural      0.15747         0.10435      1.51    0.1520
+locSuburb    -0.04876         0.05147     -0.95    0.3585
+locTown      -0.04555         0.08422     -0.54    0.5965
+tuition1k     0.01080         0.00240      4.51    0.0004
+
+   Least Squares Means for loc    
+
+Level       LSMean  Standard Error
+--------  --------  --------------
+City        0.4989                
+Rural       0.6564                
+Suburb      0.4502                
+Town        0.4534                
+

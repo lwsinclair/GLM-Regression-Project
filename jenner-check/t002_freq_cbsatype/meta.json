@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_freq_cbsatype",
+  "source_file": "GLM 1 Homework.sas",
+  "source_blob_sha": "570fd53c8aaca3915f3ab9c274d484f957fd0510",
+  "source_commit": "9539b565d8ddbbe018f3c6d4cb522da8d347d65d",
+  "tier": "real_data",
+  "notes": "Q1 PROC FREQ on cbsatype over the 18-row metro frame. Mock IPEDS tables in autoexec. Reports 10 type-1 + 8 type-2 institutions."
+}

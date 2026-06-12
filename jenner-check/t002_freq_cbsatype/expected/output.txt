@@ -1,0 +1,7 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+cbsatype    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                  10     55.56           10        55.56
+2                   8     44.44           18       100.00

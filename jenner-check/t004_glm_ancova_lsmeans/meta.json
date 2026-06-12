@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_glm_ancova_lsmeans",
+  "source_file": "GLM 1 Homework.sas",
+  "source_blob_sha": "570fd53c8aaca3915f3ab9c274d484f957fd0510",
+  "source_commit": "9539b565d8ddbbe018f3c6d4cb522da8d347d65d",
+  "tier": "real_data",
+  "notes": "Q2 CASE recode locale->City/Suburb/Town/Rural, mean-center tuition, additive ANCOVA GradRate=loc tuition1k with PROC GLM; LSMEANS loc / lines adjust=tukey. tuition1k slope p=0.0004. Mock IPEDS tables in autoexec."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T18:37:44.654030Z",
+  "_captured_run_id": "r_019ebd1ff85d7e12b27e9b3b38e026b0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table GradRates created.",
+    "NOTE: Table MetroMerged created.",
+    "NOTE: PROC PRINT completed: 18 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T18:39:55.443667Z",
+  "_captured_run_id": "r_019ebd215fcc725292f71e71d8f86975",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table MetroMerged created.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

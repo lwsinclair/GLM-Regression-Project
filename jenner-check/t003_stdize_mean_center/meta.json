@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_stdize_mean_center",
+  "source_file": "GLM 1 Homework.sas",
+  "source_blob_sha": "570fd53c8aaca3915f3ab9c274d484f957fd0510",
+  "source_commit": "9539b565d8ddbbe018f3c6d4cb522da8d347d65d",
+  "tier": "real_data",
+  "notes": "Q1 PROC STDIZE METHOD=MEAN centers tuition1k; PROC MEANS confirms centered mean=0 (min -21.38, max 19.02 over 18 rows). Mock IPEDS tables in autoexec."
+}
